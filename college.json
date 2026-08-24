@@ -1,0 +1,10 @@
+{
+  "name": "Arapahoe Community College",
+  "slug": "arapahoe",
+  "domain": "arapahoe.edu",
+  "baseUrl": "https://arapahoe.edu",
+  "toolingRepo": "audit-arapahoe.edu",
+  "resultsRepo": "arcc-audit",
+  "siteName": "Arapahoe Community College",
+  "canonicalSiteUrl": "https://thirstyhead.com/arcc-audit/"
+}
